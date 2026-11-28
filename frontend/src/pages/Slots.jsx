@@ -8,11 +8,14 @@ export default function Slots() {
   }, []);
 
   const lamp = (role, color) => {
-    const cls = role === "现运行" ? "run" : color === "绿" ? "ok" : color === "红" ? "bad" : "";
+    const dirty =
+      (role === "空闲" && color === "绿") || (role === "现运行" && color === "红");
+    const cls = dirty ? "warn" : role === "现运行" ? "run" : color === "绿" ? "ok" : color === "红" ? "bad" : "";
     return (
       <span className={`slot-lamp ${cls}`}>
         <i />
         {role}/{color}
+        {dirty ? "（交错）" : ""}
       </span>
     );
   };

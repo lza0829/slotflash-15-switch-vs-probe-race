@@ -198,5 +198,6 @@ select, input {
 .slot-lamp.ok i { background: var(--ok); box-shadow: 0 0 8px rgba(61, 186, 132, 0.6); }
 .slot-lamp.bad i { background: var(--coral); box-shadow: 0 0 8px rgba(255, 107, 90, 0.55); }
 .slot-lamp.run i { background: var(--cyan); box-shadow: 0 0 8px rgba(47, 224, 196, 0.55); }
+.slot-lamp.warn i { background: var(--warn); box-shadow: 0 0 8px rgba(230, 180, 34, 0.55); }
 
 .stack { display: grid; gap: 1rem; }
